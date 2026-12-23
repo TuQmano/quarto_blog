@@ -1,1 +1,22 @@
 /* css styles */
+
+/* Evita que imágenes, videos y links largos ensanchen la página en el celular */
+main img,
+main iframe {
+  max-width: 100%;
+}
+
+main img[height] {
+  height: auto;
+}
+
+main a.uri {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 767px) {
+  main table {
+    display: block;
+    overflow-x: auto;
+  }
+}

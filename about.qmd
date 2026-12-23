@@ -1,15 +1,16 @@
 ---
 title: "El TuQmano"
 image: profile.jpg
+description-meta: "Quién es Juan Pablo Ruiz Nicolini, el TuQmano: politólogo, trabaja con datos y visualizaciones."
 about:
   template: jolla
   links:
     - icon: twitter
-      text: TuQamno
+      text: TuQmano
       href: https://twitter.com/TuQmano
     - icon: linkedin
       text: LinkedIn
-      href: https://linkedin.com/juanpabloruiznicolini
+      href: https://www.linkedin.com/in/juanpabloruiznicolini
     - icon: github
       text: Github
       href: https://github.com/TuQmano
@@ -18,7 +19,7 @@ about:
 
 **Juan Pablo Ruiz Nicolini**
 
-También conocido como el _TuQmano._ Soy politólogo$^2$ por la Universidad Torcuato Di Tella. Trabajo con datos y visualizaciones. Me gustan las elecciones. *Cientista de Datos* en progreso (*DS*). Director del área de Datos en [Fundar](www.fund.ar)  y coordinador de datos en [argendata](argendata.fund.ar)
+También conocido como el _TuQmano._ Soy politólogo$^2$ por la Universidad Torcuato Di Tella. Trabajo con datos y visualizaciones. Me gustan las elecciones. *Cientista de Datos* en progreso (*DS*). Director del área de Datos en [Fundar](https://fund.ar)  y coordinador de datos en [argendata](https://argendata.fund.ar)
 
 ---
 

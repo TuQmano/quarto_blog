@@ -1,2 +1,6 @@
 /.quarto/
 .Rproj.user
+
+posts/data/CV_Ruiz_Nicolini.pdf
+
+**/*.quarto_ipynb
