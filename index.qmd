@@ -1,9 +1,15 @@
 ---
 title: "TuQmano"
+description-meta: "Datos, política y R: el blog de Juan Pablo Ruiz Nicolini (TuQmano)."
+open-graph:
+  description: "Datos, política y R: el blog de Juan Pablo Ruiz Nicolini (TuQmano)."
+twitter-card:
+  description: "Datos, política y R: el blog de Juan Pablo Ruiz Nicolini (TuQmano)."
 listing:
   contents: posts
   sort: "date desc"
   type: default
+  feed: true
   categories: true
   sort-ui: false
   filter-ui: false

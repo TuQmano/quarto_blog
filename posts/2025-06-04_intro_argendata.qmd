@@ -192,7 +192,7 @@ La organización del repositorio sigue un esquema lógico que refleja la clasifi
 
 Esta estructura jerárquica facilita la navegación y la identificación de los conjuntos de datos, permitiendo a los usuarios encontrar rápidamente la información de su interés.
 
-Los datos almacenados en este repositorio son los que se disponibilizan directamente para la descarga de los usuarios desde el sitio web de Argendata. Además, son la base para el procesamiento posterior realizado por el repositorio [`transformers`](https://www.google.com/search?q=%5Bhttps://github.com/argendatafundar/transformers%5D(https://github.com/argendatafundar/transformers)), que los adapta para la visualización interactiva en el *Frontend* de [argendata.fund.ar](https://argendata.fund.ar/).
+Los datos almacenados en este repositorio son los que se disponibilizan directamente para la descarga de los usuarios desde el sitio web de Argendata. Además, son la base para el procesamiento posterior realizado por el repositorio [`transformers`](https://github.com/argendatafundar/transformers), que los adapta para la visualización interactiva en el *Frontend* de [argendata.fund.ar](https://argendata.fund.ar/).
 
 #### **`data-transformers`**
 
@@ -361,7 +361,7 @@ Este proceso en dos etapas (primero ETL, luego transformación para *Frontend*) 
 \
 --------\
 
-{{< video data/argendata-historico.mp4 width: 100%; height: auto >}}
+{{< video data/Argendata-Historico.mp4 width: 100%; height: auto >}}
 
 \
 Hasta acá un resumen de lo que fue el primer año, centrado en **el camino de los datos.** En próximas publicaciones, espero con *blogueros* inivtados, avanzaremos con más detalle sobre algunos de los procesos, con especial atención al trabajo dedicado a la visualización.\

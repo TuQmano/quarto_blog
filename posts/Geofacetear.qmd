@@ -27,7 +27,7 @@ A continuación presetnaré con un ejemplo sencillo cuales (creo) son las mayore
 
 ### Número Efectivo de Partidos (NEP)[^1]
 
-Vamos a usar datos de *NEP*  basado en el trabajo de [Calvo & Escolar(2005)](http://gvptsites.umd.edu/calvo/calvo-escolar-final-completo-Mayo-30.05.pdf) y el *Atlas Electoral* de [\@andy_tow](http://twitter.com/andy_tow). El indicador computa la proporción de votos que el partido $_i$ obtiene sobre el total de votos emitidos:
+Vamos a usar datos de *NEP*  basado en el trabajo de [Calvo & Escolar(2005)](https://web.archive.org/web/20200818124525/http://gvptsites.umd.edu/calvo/calvo-escolar-final-completo-Mayo-30.05.pdf) y el *Atlas Electoral* de [\@andy_tow](http://twitter.com/andy_tow). El indicador computa la proporción de votos que el partido $_i$ obtiene sobre el total de votos emitidos:
 
 $\LARGE N_{2}=\frac{1}{\sum_{i}^{n}p_{i}^2}$
 
@@ -106,7 +106,7 @@ El gráfico anterior funciona bastante bien. Usa la función `facet_wrap` de `gg
 ---
 
 
-Una de las propuestas de `geofacet` es potenciar el desarrollo colaborativo de *geografías*. Cuando lo descubrí, de hecho, ya existía una grilla representando la geografía de Argentina (`argentina_grid1`), desarrollada por [Elio Campitelli](). Como puede leerse en el [`README.md`](https://github.com/TuQmano/geofacet_ARG/blob/master/ARGENTINA/README.md) del repositorio, decidí hacer una segunda versión basándome en el código de Elio; salvo que en este caso se eliminaron las grillas correspondientes a Malvinas y la Antartida. 
+Una de las propuestas de `geofacet` es potenciar el desarrollo colaborativo de *geografías*. Cuando lo descubrí, de hecho, ya existía una grilla representando la geografía de Argentina (`argentina_grid1`), desarrollada por [Elio Campitelli](https://twitter.com/d_olivaw). Como puede leerse en el [`README.md`](https://github.com/TuQmano/geofacet_ARG/blob/master/ARGENTINA/README.md) del repositorio, decidí hacer una segunda versión basándome en el código de Elio; salvo que en este caso se eliminaron las grillas correspondientes a Malvinas y la Antartida. 
 
 El código para crear el objeto que luego servirá como grilla para los gráficos es el siguiente. Un `data.frame` con cuatro variables. `col` y `row` marcan posiciones de filas y columnas en la grilla, `code` asigna un código a cada provincia, y `name` contiene los nombres de esos distritos. 
 

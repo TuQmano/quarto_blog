@@ -103,7 +103,7 @@ arg19 %>%
 
 Otra alternativa es analizarlos de manera gráfica[^1]:
 
-[^1]: Inspirados en [`ggplotme`](https://github.com/jcrodriguez1989/ggplotme) de [Juan Cruz Rodrígurez](https://twitter.com/CancuCS) con [Camila Higa]() - [mentaComunicación](http://mentacomunicacion.com.ar/bigdata/)- trabajamos en un _bot_ de _Twitter_ que permite consultar resultados de elecciones. La idea es que un usuario le pregunta a `@pol_ar_bot` sobre una elección, cumpliendo con los parámetros necesarios (`distrito` + `turno` + `año` + `categoria`) y el _bot_ responde graficando el resultado. **bot**: https://twitter.com/pol_Ar_bot
+[^1]: Inspirados en [`ggplotme`](https://github.com/jcrodriguez1989/ggplotme) de [Juan Cruz Rodrígurez](https://twitter.com/CancuCS) con [Camila Higa](https://twitter.com/chig4_) - [mentaComunicación](http://mentacomunicacion.com.ar/bigdata/)- trabajamos en un _bot_ de _Twitter_ que permite consultar resultados de elecciones. La idea es que un usuario le pregunta a `@pol_ar_bot` sobre una elección, cumpliendo con los parámetros necesarios (`distrito` + `turno` + `año` + `categoria`) y el _bot_ responde graficando el resultado. **bot**: https://twitter.com/pol_Ar_bot
 
 ```
 arg19 %>% 

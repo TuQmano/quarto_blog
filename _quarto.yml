@@ -1,17 +1,29 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - CNAME
+
+lang: es
 
 website:
   title: "DiaRio de un TuQmano"
+  site-url: https://tuqmano.ar
+  description: "Datos, política y R: el blog de Juan Pablo Ruiz Nicolini (TuQmano)."
+  favicon: favicon.png
+  image: profile.jpg
+  open-graph:
+    locale: es_AR
+  twitter-card:
+    creator: "@TuQmano"
   navbar:
     left: 
-      - text: 'Opinion'
+      - text: 'Opinión'
         href: https://tuqmano.tumblr.com/
-      - text: 'Researh'
+      - text: 'Research'
         href: https://www.researchgate.net/profile/Juan-Ruiz-Nicolini  
       - text: 'r-Universe'
-        href:  https://github.com/PoliticaArgentina 
+        href: https://politicaargentina.r-universe.dev
     right:
       - about.qmd
       - icon: github

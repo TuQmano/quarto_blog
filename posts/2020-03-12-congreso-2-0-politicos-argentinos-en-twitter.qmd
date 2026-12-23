@@ -121,7 +121,7 @@ include_graphics("data/ratio_rendimiento_top10.png")
 
 
 ```{r circular, echo=FALSE, fig.align='center', out.width="100%"}
-include_graphics("data/igrap_dip_plot.PNG")
+include_graphics("data/igrap_dip_plot.png")
 
 ```
 
@@ -135,7 +135,7 @@ Previsiblemente se visualiza una mayor intensidad de conexiones entre miembros d
 [Una versión interactiva ](https://mentacomunicacion.github.io/interactivos/dip_igraph.html) nos permite seleccionar a los distintos usuarios para visualizar la red que conforman sus relaciones individuales. Tomemos como ejemplo los vínculos que se generan con la cuenta `ljuez`  como _nodo_ de referencia. Allí se observa que casi la totalidad de sus vínculos se dan con el *cluster* más afin a su espacio político salvo con una única cuenta del oficialismo: `sergiomassa`. 
 
 ```{r csm, echo=FALSE, fig.align='center', out.width="100%"}
-include_graphics("data/igrpah_ljuez.PNG")
+include_graphics("data/igrpah_ljuez.png")
 
 ```
 
@@ -264,7 +264,7 @@ La parte superior agrupa la mayoría de las cuentas del nuevo oficialismo bajo l
 include_graphics("data/PCA_dip.png")
 ```
 
-(*Figura en alta resolución disponible [acá](https://raw.githubusercontent.com/mentaComunicacion/data_posts/master/congreso2.0/figs/PCA_dipNom.png)*)
+(*Figura en alta resolución disponible [acá](data/PCA_dipNom.png)*)
 
 
 Una mirada más detallada nos permite encontrar elementos salientes. Por ejemplo, considerando el espacio oficialista, se destacan la lejanía de `gallegopm`, `cbritezmisiones` y `juanmosqueda_ar` del centro del **Frente de Todos** (ocupado por cuentas como `pablocarrook` y `marabrawer`). 
@@ -305,7 +305,7 @@ Un último ejercicio consistió en revisar **cómo interactúa el público** con
 * `retweet` (re publicación - RT): mantiene la economía de esfuerzo del anterior, pero hace más visible la interacción con el resto. 
 * `reply` (respuesta - RP): el tipo de reacción que implica mayor esfuerzo al tener que elaborar una respuesta. 
 
-***"Si tuviste más respuestas a un tuit que favs o RT, entonces la cagaste"***. Cuando el `RATIO` (originalmente descripto [acá](https://www.esquire.com/news-politics/news/a54440/twitter-ratio-reply/)) toma valores altos es indicador de que la recepción del tuit fue muy mala. 
+***"Si tuviste más respuestas a un tuit que favs o RT, entonces la cagaste"***. Cuando el `RATIO` (originalmente descripto [acá](https://web.archive.org/web/20201222031506/https://www.esquire.com/news-politics/news/a54440/twitter-ratio-reply/)) toma valores altos es indicador de que la recepción del tuit fue muy mala. 
 
 $$RATIO = \frac{Respuestas}{Favs + RT} *100$$
   
@@ -315,7 +315,7 @@ $$RATIO = \frac{Respuestas}{Favs + RT} *100$$
 
 
 ```{r ternario, echo=FALSE, fig.align='center', out.width="100%"}
-include_graphics("data/ternarioDip.PNG")
+include_graphics("data/ternarioDip.png")
 
 ```
 
